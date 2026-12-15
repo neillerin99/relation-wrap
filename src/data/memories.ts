@@ -1,7 +1,7 @@
 import type { Memory } from "../types/memory";
 
 export const coverPhoto = {
-    url: "/cover.webp",
+    url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg",
     alt: "A couple walking hand in hand through a golden meadow",
 };
 
