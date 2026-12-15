@@ -41,7 +41,7 @@ export const memories: Memory[] = [
             "Candles, a tiny cake, and a kitchen-floor dance to our song. The best celebrations are the quiet ones, with just the two of us.",
         location: "Home",
         photos: [
-            { id: "ce-1", url: "/celebration-1.webp", caption: "Dinner for two" },
+            { id: "ce-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Dinner for two" },
         ],
     },
     {
@@ -52,13 +52,13 @@ export const memories: Memory[] = [
             "Sunday-morning tea, cooking too much pasta, sharing one umbrella, leaving notes for each other. It's the small things that fill up a life, and we're collecting every one.",
         location: "Everywhere, really",
         photos: [
-            { id: "lm-1", url: "/moments-1.webp", caption: "Slow mornings" },
-            { id: "lm-2", url: "/moments-2.webp", caption: "Cooking together" },
-            { id: "lm-3", url: "/moments-3.webp", caption: "Notes and polaroids" },
-            { id: "lm-4", url: "/moments-4.webp", caption: "One umbrella, two of us" },
-            { id: "lm-5", url: "/first-date-3.webp", caption: "Flowers again" },
-            { id: "lm-6", url: "/adventure-3.webp", caption: "Our favourite pier" },
-            { id: "lm-7", url: "/celebration-2.webp", caption: "Dancing in the living room" },
+            { id: "lm-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Slow mornings" },
+            { id: "lm-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Cooking together" },
+            { id: "lm-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Notes and polaroids" },
+            { id: "lm-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "One umbrella, two of us" },
+            { id: "lm-5", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Flowers again" },
+            { id: "lm-6", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Our favourite pier" },
+            { id: "lm-7", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Dancing in the living room" },
         ],
     },
 ];
