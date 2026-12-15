@@ -14,9 +14,9 @@ export const memories: Memory[] = [
             "Nervous smiles, two coffees that went cold because we forgot to drink them, and a walk that somehow lasted until the streetlights came on. We didn't know it yet, but this was the beginning.",
         location: "The little café on Willow Street",
         photos: [
-            { id: "fd-1", url: "/first-date-1.webp", caption: "Coffee we never finished" },
-            { id: "fd-2", url: "/first-date-2.webp", caption: "The bench where we talked for hours" },
-            { id: "fd-3", url: "/first-date-3.webp", caption: "Flowers, just because" },
+            { id: "fd-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Coffee we never finished" },
+            { id: "fd-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "The bench where we talked for hours" },
+            { id: "fd-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Flowers, just because" },
         ],
     },
     {
@@ -27,10 +27,10 @@ export const memories: Memory[] = [
             "A last-minute road trip with no real plan. We chased the coast, got happily lost on a country road, and ate the best sandwiches of our lives on a pier at sunset.",
         location: "The Coast Road",
         photos: [
-            { id: "ad-1", url: "/adventure-1.webp", caption: "Sunrise from the cliffs" },
-            { id: "ad-2", url: "/adventure-2.webp", caption: "Our trusty little car" },
-            { id: "ad-3", url: "/adventure-3.webp", caption: "Feet over the water" },
-            { id: "ad-4", url: "/adventure-4.webp", caption: "The trail we took by mistake" },
+            { id: "ad-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Sunrise from the cliffs" },
+            { id: "ad-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Our trusty little car" },
+            { id: "ad-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Feet over the water" },
+            { id: "ad-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "The trail we took by mistake" },
         ],
     },
     {
