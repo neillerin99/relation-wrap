@@ -7,16 +7,15 @@ export const coverPhoto = {
 
 export const memories: Memory[] = [
     {
-        id: "first-date",
-        date: "2025-02-14",
-        title: "Our First Date",
+        id: "new-year",
+        date: "2026-01-01",
+        title: "2026 Starts!",
         description:
-            "Nervous smiles, two coffees that went cold because we forgot to drink them, and a walk that somehow lasted until the streetlights came on. We didn't know it yet, but this was the beginning.",
-        location: "The little café on Willow Street",
+            "So gratefult to have completed 2025 with you my lovey! Thankful to have you by my side, and I'm excited to start 2026 with you!",
         photos: [
-            { id: "fd-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Coffee we never finished" },
-            { id: "fd-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "The bench where we talked for hours" },
-            { id: "fd-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Flowers, just because" },
+            { id: "nw-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797494581/IMG-20251231-WA0034.jpg", caption: "The chef posing on the food!" },
+            { id: "nw-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797494580/IMG-20251231-WA0033.jpg", caption: "First pic of you for 2026 my love!" },
+            { id: "nw-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797494854/IMG-20251231-WA0022.jpg", caption: "Check out all these food!" },
         ],
     },
     {
