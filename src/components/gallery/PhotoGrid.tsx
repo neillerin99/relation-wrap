@@ -49,7 +49,7 @@ export function PhotoGrid({ photos, onOpen }: PhotoGridProps) {
 
     if (count === 1) {
         return (
-            <div className="aspect-[4/3] w-full">
+            <div className="w-full">
                 <PhotoTile photo={photos[0]} index={0} onOpen={onOpen} />
             </div>
         );
@@ -70,10 +70,11 @@ export function PhotoGrid({ photos, onOpen }: PhotoGridProps) {
 
     if (count === 3) {
         return (
-            <div className="grid aspect-[4/3] grid-cols-2 grid-rows-2 gap-3">
-                <div className="row-span-2">
+            <div className="grid grid-cols-2 grid-rows-2 gap-3">
+                <div className="col-span-2">
                     <PhotoTile photo={photos[0]} index={0} onOpen={onOpen} />
                 </div>
+
                 <PhotoTile photo={photos[1]} index={1} onOpen={onOpen} />
                 <PhotoTile photo={photos[2]} index={2} onOpen={onOpen} />
             </div>

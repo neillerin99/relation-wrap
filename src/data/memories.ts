@@ -19,28 +19,26 @@ export const memories: Memory[] = [
         ],
     },
     {
-        id: "first-adventure",
-        date: "2025-05-03",
-        title: "Our First Adventure",
+        id: "visa-approved",
+        date: "2026-01-06",
+        title: "Visa Approved!",
         description:
-            "A last-minute road trip with no real plan. We chased the coast, got happily lost on a country road, and ate the best sandwiches of our lives on a pier at sunset.",
-        location: "The Coast Road",
+            "My visa got approved! You messaged me, my love, while I was at work, and I honestly had such mixed emotions. I was overwhelmed with joy and happiness, but at the same time, I couldn't help but feel a little sad knowing that we'll be miles apart, with you in the Philippines and me here in Australia.",
         photos: [
-            { id: "ad-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Sunrise from the cliffs" },
-            { id: "ad-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Our trusty little car" },
-            { id: "ad-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Feet over the water" },
-            { id: "ad-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "The trail we took by mistake" },
+            { id: "va-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797577678/Screenshot_From_2026-12-18_18-07-14.png", caption: "Bibi's message!" }
         ],
     },
     {
-        id: "celebration",
-        date: "2025-08-21",
-        title: "A Special Celebration",
+        id: "it-park",
+        date: "2026-01-15",
+        title: "Quick IT Park Date!",
         description:
-            "Candles, a tiny cake, and a kitchen-floor dance to our song. The best celebrations are the quiet ones, with just the two of us.",
+            "You took your PTE exam on this day, my pinangga! Afterwards, we had a quick little date at IT Park with Tita. My love, IT Park will always be our Cebu HQ! ❤️",
         location: "Home",
         photos: [
-            { id: "ce-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Dinner for two" },
+            { id: "it-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797580806/IMG_2333.jpg", caption: "Quick dinner with Tita sa Sugbo Mercado pinangga! I think we ordered the steak?" },
+            { id: "it-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797580807/IMG_2337.jpg", caption: "Quick pose for the mirror in Uniqlo lovey!" },
+            { id: "it-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797580808/IMG_2336.jpg", caption: "Hugging what's mine." },
         ],
     },
     {
