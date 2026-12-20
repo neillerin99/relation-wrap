@@ -34,7 +34,7 @@ export const memories: Memory[] = [
         title: "Quick IT Park Date!",
         description:
             "You took your PTE exam on this day, my pinangga! Afterwards, we had a quick little date at IT Park with Tita. My love, IT Park will always be our Cebu HQ! ❤️",
-        location: "Home",
+        location: "Cebu IT Park",
         photos: [
             { id: "it-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797580806/IMG_2333.jpg", caption: "Quick dinner with Tita sa Sugbo Mercado pinangga! I think we ordered the steak?" },
             { id: "it-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797580807/IMG_2337.jpg", caption: "Quick pose for the mirror in Uniqlo lovey!" },
@@ -42,20 +42,130 @@ export const memories: Memory[] = [
         ],
     },
     {
-        id: "little-moments",
-        date: "2025-11-09",
-        title: "Little Moments Together",
+        id: "jan-monthsary",
+        date: "2026-01-16",
+        title: "January Monthsary!",
         description:
-            "Sunday-morning tea, cooking too much pasta, sharing one umbrella, leaving notes for each other. It's the small things that fill up a life, and we're collecting every one.",
-        location: "Everywhere, really",
+            "First Monthsary of the year my pinangga! We're just warming up for the year!",
         photos: [
-            { id: "lm-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Slow mornings" },
-            { id: "lm-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Cooking together" },
-            { id: "lm-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Notes and polaroids" },
-            { id: "lm-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "One umbrella, two of us" },
-            { id: "lm-5", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Flowers again" },
-            { id: "lm-6", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Our favourite pier" },
-            { id: "lm-7", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1796882207/hero.jpg", caption: "Dancing in the living room" },
+        ],
+    },
+    {
+        id: "jan-26-date",
+        date: "2026-01-26",
+        title: "Panglao Datey!",
+        description:
+            "We had our Panglao date on this day pinangga, we went to Bellemar mall for a quick KFC breakfast, and then went to look for some ukay-ukay!",
+        location: "Bellemar, Panglao, Bohol",
+        photos: [
+        ],
+    },
+    {
+        id: "jan-27-date",
+        date: "2026-01-26",
+        title: "Boyfie slept overnight!",
+        description:
+            "After the Panglao date love, boyfie slept overnight! We went for a quick drive to Sikatuna love, and then a quick Cafe run to Panglao to buy some aman bread!",
+        photos: [
+            { id: "jan-27-date-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797715408/IMG_2809.jpg", caption: "Quick drive to Sikatuna with bibi!" },
+            { id: "jan-27-date-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797715406/IMG_2807.jpg", caption: "Boyfie the driver as always!" },
+            { id: "jan-27-date-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797715404/fxn_2026-01-27_113305.275.jpg", caption: "Quick cafe run to panglao to buy some pastries!" },
+            { id: "jan-27-date-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797715404/fxn_2026-01-27_112718.143.jpg", caption: "Boyfie enjoying the view!" },
+            { id: "jan-27-date-5", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797715406/IMG_2854.jpg", caption: "Mandatory mirror pic!" },
+        ],
+    },
+    {
+        id: "boyfie-despidida",
+        date: "2026-02-04",
+        title: "Boyfie's farewell party!",
+        description:
+            "So happy to have you meet the family first time pinangga! We went on a little tricycle ride as well lovey! Felt a mix of emotions here my pinangga, but I was so happy to have you here on this day!",
+        photos: [
+            { id: "boyfie-despidida-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716762/IMG_3151.jpg", caption: "Quick picture with my beloved!" },
+            { id: "boyfie-despidida-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716754/IMG_3127.jpg", caption: "Picture with tricycle driver!" },
+            { id: "boyfie-despidida-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716752/IMG_0008.jpg", caption: "Cute picture of us lovey!" },
+            { id: "boyfie-despidida-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716756/IMG_3175.jpg", caption: "Thanks for the cakey my love!" },
+        ],
+    },
+    {
+        id: "boyfie-flight",
+        date: "2026-02-06",
+        title: "Boyfie's flight to AU!",
+        description:
+            "Bittersweet moment my pinangga! Mixed emotions on this day! But this is temporary for now my love! Before we know it, it's your turn!",
+        photos: [
+            { id: "boyfie-flight-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797719720/Screenshot_From_2026-12-20_09-34-56.png", caption: "Early morning message from  you!" },
+            { id: "boyfie-flight-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797719816/IMG_3241.jpg", caption: "Of course Toby pic is mandatory!" },
+            { id: "boyfie-flight-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797719813/IMG_3268.jpg", caption: "Always here for you love!" },
+            { id: "boyfie-flight-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797719831/IMG_3298.jpg", caption: "Temporary distance for now love!" },
+        ],
+    },
+    {
+        id: "boyfie-travel",
+        date: "2026-02-07",
+        title: "Boyfie travels by plane!",
+        description:
+            "Boyfie went for a long flight from PH to AU pinangga!",
+        photos: [
+            { id: "boyfie-travel-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797720281/IMG_0091.jpg", caption: "Ready for boarding!" },
+            { id: "boyfie-travel-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797720280/IMG_0103.jpg", caption: "Let the long flight begin!" },
+        ],
+    },
+    {
+        id: "boyfie-arrival",
+        date: "2026-02-08",
+        title: "Boyfie arrived!",
+        location: "Hobart, Tasmania",
+        description:
+            "Boyfie finally arrived in Tassie, lovey! 🥹 Such a cold welcome down here! Wish you were here to experience it with me, my love. But soon, lovey, it'll be your turn! Can't wait for the day we get to explore this place together! ❤️",
+        photos: [
+            { id: "boyfie-arrival-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797720494/att.F_-JkDfFDR6_iYgoZsCeDh7dZaM2TUu2mX60K0fYF7s.jpg", caption: "Mandatory arrival pic!" },
+            { id: "boyfie-arrival-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797720496/IMG_0138.jpg", caption: "First ever pic that I've taken love!" },
+        ],
+    },
+    {
+        id: "boyfie-hobart",
+        date: "2026-02-10",
+        title: "Boyfie travels Hobart!",
+        description:
+            "Went to UTAS to get my student ID on this day, lovey! Afterwards, I took a little stroll around Hobart and got to explore more of this beautiful place. The old buildings, lovely streets, and sunny weather made it such a nice little adventure. I couldn't help but think how much you'd love it here, my love! Hopefully, someday, we get to walk these streets together. ❤️",
+        location: "Hobart, Tasmania",
+        photos: [
+            { id: "boyfie-hobart-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797721039/590452f4-1fe0-4d87-a4b6-9f562e238ecd.jpg", caption: "The Forest Campus" },
+            { id: "boyfie-hobart-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797721043/IMG_0231.jpg", caption: "Cool oldish building!" },
+            { id: "boyfie-hobart-2", url: " https://res.cloudinary.com/atpxjetd/image/upload/v1797721041/IMG_0228.jpg", caption: "A sunny day in Hobart!" },
+
+        ],
+    },
+    {
+        id: "valentines",
+        date: "2026-02-14",
+        title: "Valentine's Day!",
+        description:
+            "The day of hearts is finally here, pinangga! ❤️ I got you a little cakey and requested a lovely picture of you with it, and my bibi absolutely delivered! 🥹 Even though we're celebrating Valentine's from different places, seeing you enjoy your little surprise makes me so happy. Wish I could've been there to celebrate with you, my love. Here's to many more Valentine's Days together! ❤️",
+        photos: [
+            { id: "valentines-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797722424/IMG-20260214-WA0024.jpg", caption: "Peace out!" },
+            { id: "valentines-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797722425/IMG-20260214-WA0026.jpg", caption: "Red dress for the red cake!" },
+        ],
+    },
+    {
+        id: "march-monthsary",
+        date: "2026-03-16",
+        title: "March Monthsary!",
+        description:
+            "Two months of loving each other from different countries. 🥺❤️ Even though we couldn't celebrate side by side, we still made sure to greet each other and share the little moment. I may have been a little late with my greeting, but never late in loving you. Soon, my love, we'll celebrate our monthsaries together again.",
+        photos: [
+
+        ],
+    },
+    {
+        id: "salamanca",
+        date: "2026-03-28",
+        title: "Boyfie's first job!",
+        description:
+            "Got my first little job in Tassie, lovey! ❤️ A tiring but exciting experience and another little milestone in my journey here. ",
+        photos: [
+            { id: "salamanca-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797764936/IMG-20260328-WA0005.jpg", caption: "Mandatory fit check!" },
         ],
     },
 ];

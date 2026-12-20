@@ -61,7 +61,7 @@ export function PhotoGrid({ photos, onOpen }: PhotoGridProps) {
                 <div className="aspect-[3/4]">
                     <PhotoTile photo={photos[0]} index={0} onOpen={onOpen} />
                 </div>
-                <div className="mt-8 aspect-[3/4]">
+                <div className="aspect-[3/4]">
                     <PhotoTile photo={photos[1]} index={1} onOpen={onOpen} />
                 </div>
             </div>
