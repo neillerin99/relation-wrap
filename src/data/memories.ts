@@ -163,9 +163,74 @@ export const memories: Memory[] = [
         date: "2026-03-28",
         title: "Boyfie's first job!",
         description:
-            "Got my first little job in Tassie, lovey! ❤️ A tiring but exciting experience and another little milestone in my journey here. ",
+            "Got my first little job in Salamanca Market, lovey! ❤️ A tiring but exciting experience and another little milestone in my journey here.",
         photos: [
             { id: "salamanca-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797764936/IMG-20260328-WA0005.jpg", caption: "Mandatory fit check!" },
+        ],
+    },
+    {
+        id: "emilio",
+        date: "2026-04-06",
+        title: "Don Emilio Texted you for an examination!",
+        description:
+            "After weeks of job hunting, you finally got a message for an examination at Don Emilio, lovey! Such an exciting opportunity and a little breakthrough after all those applications. I was so happy that something was finally coming your way, my love! ❤️",
+        photos: [
+            { id: "emilio-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797812019/IMG-20260406-WA0018.jpg", caption: "Bibi deserved this!" },
+        ],
+    },
+    {
+        id: "emilio-2",
+        date: "2026-04-13",
+        title: "Don Emilio Exam Day!",
+        location: "Don Emilio Del Valle Memorial Hospital, Ubay, Bohol",
+        description:
+            "You went to Ubay and took the exam for Don Emilio my lovey! Aced it as always my love!",
+        photos: [
+            { id: "emilio-2-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797813217/IMG-20260413-WA0003.jpg", caption: "First look of your soon to be workplace!" },
+        ],
+    },
+    {
+        id: "anniversary",
+        date: "2026-04-16",
+        title: "Happy Anniversary!",
+        description:
+            "Happy anniversary, my lovey! ❤️ Here's to another beautiful year of love, laughter, and making more memories together. No matter the distance, always you and me, pinangga!",
+        photos: [
+            { id: "anniversary-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797813938/IMG-20260416-WA0011.jpg", caption: "You made this beautiful compilation!" },
+            { id: "anniversary-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797813938/IMG-20260416-WA0020.jpg", caption: "White roses for my love!" },
+            { id: "anniversary-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797813937/IMG-20260416-WA0014.jpg", caption: "Of course Toby is mandatory" },
+            { id: "anniversary-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797813937/IMG-20260416-WA0019.jpg", caption: "Just beautiful!" },
+
+        ],
+    },
+    {
+        id: "emilio-interview",
+        date: "2026-05-13",
+        title: "Don Emilio Interview Day!",
+        location: "Don Emilio Del Valle Memorial Hospital, Ubay, Bohol",
+        description:
+            "You travelled to Ubay on your own for an interview this day, love! I remember how anxious and pressured you felt while waiting for the results. After such a long job hunt, you finally had a potential employer!",
+        photos: [
+            { id: "emilio-interview-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797818568/IMG-20260513-WA0001.jpg", caption: "Taking the bus!" },
+            { id: "emilio-interview-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797818669/IMG-20260513-WA0016.jpg", caption: "What a long queue for the interview!" },
+        ],
+    },
+    {
+        id: "april-monthsary",
+        date: "2026-05-16",
+        title: "April Monthsary!",
+        description:
+            "Our April monthsary is here, my love! I actually forgot about it this time, and I'm sorry, pinangga! Hahaha, please forgive my short-term memory. Regardless, another month of loving you and making memories together! I love you always!",
+        photos: [
+        ],
+    },
+    {
+        id: "last-class",
+        date: "2026-05-21",
+        title: "Last class for the semester!",
+        description:
+            "I wrapped up the entire semester on this day, love! It was such a fun and fulfilling experience. I learned so many new things about IT, gained valuable knowledge, and experienced plenty of things along the way. I'm also grateful to have had you by my side, supporting and encouraging me throughout the semester!",
+        photos: [
         ],
     },
 ];
