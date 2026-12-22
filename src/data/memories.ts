@@ -85,6 +85,7 @@ export const memories: Memory[] = [
             { id: "boyfie-despidida-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716754/IMG_3127.jpg", caption: "Picture with tricycle driver!" },
             { id: "boyfie-despidida-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716752/IMG_0008.jpg", caption: "Cute picture of us lovey!" },
             { id: "boyfie-despidida-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797716756/IMG_3175.jpg", caption: "Thanks for the cakey my love!" },
+            { id: "boyfie-despidida-4", url: "    https://res.cloudinary.com/atpxjetd/image/upload/v1797716760/IMG_3185.jpg", caption: "Quick drive!" },
         ],
     },
     {
@@ -283,6 +284,56 @@ export const memories: Memory[] = [
             "Boyfie had his first shift as a housekeeper on this day! Little did he know, it was the beginning of a long and challenging series of shifts.",
         photos: [
 
+        ],
+    },
+    {
+        id: "july-monthsary",
+        date: "2026-07-16",
+        title: "July Monthsary!",
+        description:
+            "A little change this monthsary, love! We both have stable jobs now, and life has become a bit busier for us. But every bit of hard work is for the future we're building together. I'm happy we're growing and working towards our dreams, side by side!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "new-role",
+        date: "2026-07-29",
+        title: "Boyfie's New Role at Ibis!",
+        description:
+            "Boyfie's first shift as a Public Area Cleaner at Ibis, love! This marked the beginning of a new journey of night shifts, hard work, and another step towards our future.",
+        photos: [
+
+        ],
+    },
+    {
+        id: "kistler-bakes",
+        date: "2026-08-13",
+        title: "Bakery dream!",
+        description: "The banana cake craze was really taking off, love! You even created a little design for a possible bakery of your own someday. I thought it was the cutest idea!",
+        photos: [
+            { id: "kistler-bakes-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964436/IMG-20260813-WA0001.jpg", caption: "Cute logo design!" },
+            { id: "kistler-bakes-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964436/IMG-20260813-WA0000.jpg", caption: "A more beige design!" },
+
+        ],
+    },
+    {
+        id: "aug-monthsary",
+        date: "2026-08-16",
+        title: "August monthsary!",
+        description: "August is here, and so is another monthsary, my lovey! Another month of loving, growing, and making memories together. I'm so grateful to have you by my side. Here's to many more months of us. I love you!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "oath-taking",
+        date: "2026-08-24",
+        title: "Hospital Oath-Taking!",
+        description: "Oath-taking day, love! You're officially an employee now (even though you've been working for a while already)! I'm so proud of you, pinangga. It was also Lolo's burial today, and I'm especially grateful that you were there. Thank you love.",
+        photos: [
+            { id: "oath-taking-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964980/IMG-20260824-WA0037.jpg", caption: "It is official!" },
+            { id: "oath-taking-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964980/IMG-20260824-WA0039.jpg", caption: "Cutie!" },
         ],
     },
 ];
