@@ -233,4 +233,56 @@ export const memories: Memory[] = [
         photos: [
         ],
     },
+    {
+        id: "accepted",
+        date: "2026-06-02",
+        title: "Long awaited news!",
+        description:
+            "After months of uncertainty, anxiety, and stress, you finally got accepted by Don Emilio Del Valle Hospital, my love! I'm so happy and proud of you. All your patience and hard work have finally paid off. You deserve this!",
+        photos: [
+            { id: "accepted-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797853719/IMG-20260602-WA0014.jpg", caption: "Proud of you!" },
+            { id: "accepted-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797853719/IMG-20260602-WA0012.jpg", caption: "Bought you a wallet!" },
+        ],
+    },
+    {
+        id: "requirements",
+        date: "2026-06-03",
+        title: "Checking in at DEDVMH!",
+        description:
+            "You went straight to the hospital today to work on your requirements checklist, love! It was a tiring day, but a fulfilling one as you took another step closer to starting this new chapter.",
+        photos: [
+            { id: "requirements-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797853820/IMG-20260603-WA0003.jpg", caption: "Proud of you!" },
+            { id: "requirements-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797853821/IMG-20260603-WA0005.jpg", caption: "New home!" },
+        ],
+    },
+    {
+        id: "june-monthsary",
+        date: "2026-06-16",
+        title: "June Monthsary!",
+        description:
+            "Our June monthsary is here, love! So many things happened this month, especially with you being busy preparing for your new job. Despite everything going on, I'm happy and grateful that we get to celebrate another month together.",
+        photos: [
+        ],
+    },
+    {
+        id: "work",
+        date: "2026-06-18",
+        title: "First day of official work at DEDVMH!",
+        description:
+            "Finally, love! After days of completing your requirements, you officially started your first day at your new job! There were plenty of adjustments as you settled into a new environment, but I knew how happy you were. I'm so proud of you and excited for this new chapter in your life!",
+        photos: [
+            { id: "work-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797904884/IMG-20260618-WA0005.jpg", caption: "New work fit!" },
+            { id: "work-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797904884/IMG-20260618-WA0006.jpg", caption: "Looking good!" },
+        ],
+    },
+    {
+        id: "work-boyfie",
+        date: "2026-06-30",
+        title: "Boyfie's new work at Ibis",
+        description:
+            "Boyfie had his first shift as a housekeeper on this day! Little did he know, it was the beginning of a long and challenging series of shifts.",
+        photos: [
+
+        ],
+    },
 ];
