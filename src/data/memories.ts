@@ -336,4 +336,111 @@ export const memories: Memory[] = [
             { id: "oath-taking-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964980/IMG-20260824-WA0039.jpg", caption: "Cutie!" },
         ],
     },
+    {
+        id: "sept-monthsary",
+        date: "2026-09-16",
+        title: "September Monthsary!",
+        description: "September is here, and so is another monthsary, my lovey! Another month of love, laughter, and making memories together. No matter how busy life gets, I'm always grateful to have you by my side. Here's to more months of us.I love you!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "boyfie-pics",
+        date: "2026-09-21",
+        title: "Boyfie sent some pics!",
+        description: "A little pictorial for boyfie, love! Just look at those awkward poses, haha! They may be a bit silly, but you loved them nonetheless.Special thanks to Cedrick for taking the pictures!",
+        photos: [
+            { id: "boyfie-pics-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797999145/IMG-20260921-WA0030.jpg", caption: "Sheesh!" },
+            { id: "boyfie-pics-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797999145/IMG-20260921-WA0028.jpg", caption: "Side view!" },
+            { id: "boyfie-pics-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797999146/IMG-20260921-WA0031.jpg", caption: "Chuyens!" },
+            { id: "boyfie-pics-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797999146/IMG-20260921-WA0023.jpg", caption: "So awkward!" },
+        ],
+    },
+    {
+        id: "oct-monthsary",
+        date: "2026-10-16",
+        title: "October Monthsary!",
+        description: "October is here, and so is another monthsary, my lovey! Another month of loving, supporting, and growing together. No matter what life brings our way, I'm always thankful to have you by my side. Here's to more memories and many more months of us. I love you!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "kc-bday",
+        date: "2026-10-29",
+        title: "It's your birthday!",
+        description: "Birthday time, my love! So happy to celebrate another year of your life, even from miles away. You had a little adventure around Cebu, and a birthday cake was waiting for you when you got back. I wish I could have celebrated with you in person, but I hope your day was as special as you are to me. I love you!",
+        photos: [
+            { id: "kc-bday-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052245/IMG-20261029-WA0005.jpg", caption: "Go get em bday girl!" },
+            { id: "kc-bday-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052244/IMG-20261029-WA0020.jpg", caption: "Photogenic as always!" },
+            { id: "kc-bday-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052244/IMG-20261030-WA0007.jpg", caption: "So pretty!" },
+            { id: "kc-bday-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052244/IMG-20261030-WA0008.jpg", caption: "Aesthetic!" },
+            { id: "kc-bday-5", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052250/IMG-20261101-WA0001.jpg", caption: "Hmmm who gave you the cake?" },
+        ],
+    },
+    {
+        id: "boyfie-achivement",
+        date: "2026-11-09",
+        title: "Little boyfie achievement!",
+        description: "Boyfie received an award for being a good student on this day, love! We even had a proper awarding ceremony and everything, haha! A little recognition for all the hard work and effort put into studying!",
+        photos: [
+            { id: "boyfie-achivement-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052750/att.-PlGKrvm5K7lBirS71D03zPh-R94j_qu0vsaEviTisI.jpg", caption: "Awkward as ever!" },
+            { id: "boyfie-achivement-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052699/IMG-20261109-WA0023.jpg", caption: "Got the goods!" },
+            { id: "boyfie-achivement-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052750/att.ayav2fVae6kRZOjkzWTJN7PG5gBEWM-ITwgdE5L7QXA.jpg", caption: "Credits to Cedrick for the pic!" },
+            { id: "boyfie-achivement-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052750/att.EQaBZz35MyKiu67LbRIYPojl64ksd6d22y1OiHZWqLs.jpg", caption: "Peace out!" },
+
+        ],
+    },
+    {
+        id: "boyfie-bday",
+        date: "2026-11-11",
+        title: "Boyfie's birthday!",
+        description: "Thank you for making my birthday special, lovey! Even though we're miles apart, you still found a way to surprise me and make me feel loved. I'm so grateful for the effort you put into making my day memorable.Special thanks to Cedrick for helping make the surprise happen!",
+        photos: [
+            { id: "boyfie-bday-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798053153/57cc570f-6831-4742-abfe-74c6637e7a2a.jpg", caption: "Jwu to a cake!" },
+            { id: "boyfie-bday-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798053153/fdbd9bd1-25f1-41c1-a572-f9308ef8cb0a.jpg", caption: "Thank you love!" },
+
+        ],
+    },
+    {
+        id: "nov-monthsary",
+        date: "2026-11-16",
+        title: "November Monthsary!",
+        description: "November is here, and so is another monthsary, my lovey! Another month of love, patience, and supporting each other through life's little challenges. No matter how busy or far apart we are, I'm always grateful that we have each other. Here's to more memories and many more months of us. I love you!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "sydney",
+        date: "2026-12-13",
+        title: "Sydney Trip!",
+        description: "Boyfie went on a little trip to Sydney, love! It was such an amazing city, and I knew you would enjoy exploring it too. I can't wait for the day we get to visit together and finally check out all the museums you've listed down. Soon, my love!",
+        photos: [
+            { id: "sydney-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798054029/IMG-20261213-WA0027.jpg", caption: "Mandatory pics!" },
+            { id: "sydney-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798054030/IMG-20261213-WA0029.jpg", caption: "Not bad from boyfie!" },
+            { id: "sydney-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798054030/IMG-20261213-WA0036.jpg", caption: "With the side view!" },
+            { id: "sydney-4", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798054030/IMG-20261213-WA0058.jpg", caption: "Got the requested shirt!" },
+
+        ],
+    },
+    {
+        id: "dec-monthsary",
+        date: "2026-12-16",
+        title: "December Monthsary!",
+        description: "December is here, and so is another monthsary, my lovey! Another month of love, growth, and making memories together. As the year comes to an end, I'm so grateful for everything we've shared and for having you by my side through it all. Here's to more adventures and many more months of us. I love you!",
+        photos: [
+
+        ],
+    },
+    {
+        id: "christmas",
+        date: "2026-12-25",
+        title: "Christmas!",
+        description: "Merry Christmas, my lovey! Even though we're spending this Christmas miles apart, you never feel far from my heart. I'm so grateful for all the love, patience, and happiness you've brought into my life this year. We've shared so many memories, overcome challenges, and continued supporting each other through everything. I wish I could be there to celebrate with you, but I'm looking forward to the day we can finally spend Christmas together. Until then, you're always my favourite gift. I love you, my pinangga!",
+        photos: [
+
+        ],
+    },
 ];
