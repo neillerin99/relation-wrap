@@ -249,6 +249,7 @@ export const memories: Memory[] = [
         id: "requirements",
         date: "2026-06-03",
         title: "Checking in at DEDVMH!",
+        location: "Don Emilio Del Valle Memorial Hospital, Ubay, Bohol",
         description:
             "You went straight to the hospital today to work on your requirements checklist, love! It was a tiring day, but a fulfilling one as you took another step closer to starting this new chapter.",
         photos: [
@@ -269,6 +270,7 @@ export const memories: Memory[] = [
         id: "work",
         date: "2026-06-18",
         title: "First day of official work at DEDVMH!",
+        location: "Don Emilio Del Valle Memorial Hospital, Ubay, Bohol",
         description:
             "Finally, love! After days of completing your requirements, you officially started your first day at your new job! There were plenty of adjustments as you settled into a new environment, but I knew how happy you were. I'm so proud of you and excited for this new chapter in your life!",
         photos: [
@@ -330,6 +332,7 @@ export const memories: Memory[] = [
         id: "oath-taking",
         date: "2026-08-24",
         title: "Hospital Oath-Taking!",
+        location: "Don Emilio Del Valle Memorial Hospital, Ubay, Bohol",
         description: "Oath-taking day, love! You're officially an employee now (even though you've been working for a while already)! I'm so proud of you, pinangga. It was also Lolo's burial today, and I'm especially grateful that you were there. Thank you love.",
         photos: [
             { id: "oath-taking-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797964980/IMG-20260824-WA0037.jpg", caption: "It is official!" },
@@ -349,6 +352,7 @@ export const memories: Memory[] = [
         id: "boyfie-pics",
         date: "2026-09-21",
         title: "Boyfie sent some pics!",
+        location: "University of Tasmania Sandy Bay",
         description: "A little pictorial for boyfie, love! Just look at those awkward poses, haha! They may be a bit silly, but you loved them nonetheless.Special thanks to Cedrick for taking the pictures!",
         photos: [
             { id: "boyfie-pics-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1797999145/IMG-20260921-WA0030.jpg", caption: "Sheesh!" },
@@ -383,6 +387,7 @@ export const memories: Memory[] = [
         id: "boyfie-achivement",
         date: "2026-11-09",
         title: "Little boyfie achievement!",
+        location: "University of Tasmania Sandy Bay",
         description: "Boyfie received an award for being a good student on this day, love! We even had a proper awarding ceremony and everything, haha! A little recognition for all the hard work and effort put into studying!",
         photos: [
             { id: "boyfie-achivement-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798052750/att.-PlGKrvm5K7lBirS71D03zPh-R94j_qu0vsaEviTisI.jpg", caption: "Awkward as ever!" },
@@ -416,6 +421,7 @@ export const memories: Memory[] = [
         id: "sydney",
         date: "2026-12-13",
         title: "Sydney Trip!",
+        location: "Sydney, Australia",
         description: "Boyfie went on a little trip to Sydney, love! It was such an amazing city, and I knew you would enjoy exploring it too. I can't wait for the day we get to visit together and finally check out all the museums you've listed down. Soon, my love!",
         photos: [
             { id: "sydney-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798054029/IMG-20261213-WA0027.jpg", caption: "Mandatory pics!" },
