@@ -448,6 +448,7 @@ export const memories: Memory[] = [
         photos: [
             { id: "christmas-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798175671/37678.jpg", caption: "Beautiful lady in red!" },
             { id: "christmas-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798175691/37461.jpg", caption: "Typical boyfie pose!" },
+            { id: "christmas-3", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798181479/23ea5e77-57ad-48f0-a78a-d22e30655101.jpg", caption: "Bibi got the goods!" },
         ],
     },
 ];
