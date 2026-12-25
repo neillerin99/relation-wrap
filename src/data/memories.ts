@@ -446,7 +446,8 @@ export const memories: Memory[] = [
         title: "Christmas!",
         description: "Merry Christmas, my lovey! Even though we're spending this Christmas miles apart, you never feel far from my heart. I'm so grateful for all the love, patience, and happiness you've brought into my life this year. We've shared so many memories, overcome challenges, and continued supporting each other through everything. I wish I could be there to celebrate with you, but I'm looking forward to the day we can finally spend Christmas together. Until then, you're always my favourite gift. I love you, my pinangga!",
         photos: [
-
+            { id: "christmas-1", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798175671/37678.jpg", caption: "Beautiful lady in red!" },
+            { id: "christmas-2", url: "https://res.cloudinary.com/atpxjetd/image/upload/v1798175691/37461.jpg", caption: "Typical boyfie pose!" },
         ],
     },
 ];
